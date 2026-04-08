@@ -59,13 +59,13 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 ## Instructions
 
-After cloning this in your Visual Studio Code from GitHub, command these in your terminal:
+pag tapos clone sa vs studio code sa github, i command naton ang mga amo ni:
 1. composer update
 2. npm i preline
 3. php artisan migrate
 4. npm run build
 
-Before you proceed to login, make sure you command these in your terminal:
+antis ka mag proceed sa login, siguradoha danay nga ma command mo ini sa terminal niyo danay:
 1. php artisan db:seed --class=PermissionSeeder
 2. php artisan db:seed --class=DatabaseSeeder
 
