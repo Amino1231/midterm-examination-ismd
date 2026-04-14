@@ -64,10 +64,12 @@ pag tapos clone sa vs studio code sa github, i command naton ang mga amo ni:
 2. npm i preline
 3. php artisan migrate
 4. npm run build
+5. cp .env.example .env
 
 antis ka mag proceed sa login, siguradoha danay nga ma command mo ini sa terminal niyo danay:
 1. php artisan db:seed --class=PermissionSeeder
 2. php artisan db:seed --class=DatabaseSeeder
+3. php artisan key:generate
 
 ## Test Accounts
 
